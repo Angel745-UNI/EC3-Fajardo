@@ -12,12 +12,17 @@ class Estudiante {
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("=== SISTEMA DE REGISTRO DE ESTUDIANTES ===");
-        // Ahora el sistema tiene una lista para guardar datos
+        Scanner scanner = new Scanner(System.in);
         ArrayList<Estudiante> lista = new ArrayList<>();
         
-        System.out.println("1. Registrar Estudiante");
-        System.out.println("2. Mostrar Estudiantes");
-        System.out.println("3. Salir");
+        System.out.println("=== REGISTRANDO ESTUDIANTE ===");
+        System.out.print("Ingrese nombre: ");
+        String nom = scanner.nextLine();
+        System.out.print("Ingrese edad: ");
+        int ed = scanner.nextInt();
+        
+        // Guardamos en la lista que creamos en el paso anterior
+        lista.add(new Estudiante(nom, ed));
+        System.out.println("Estudiante registrado con exito.");
     }
 }
