@@ -1,5 +1,14 @@
 import java.util.Scanner;
 
+class Estudiante {
+    String nombre;
+    int edad;
+    Estudiante(String nombre, int edad) {
+        this.nombre = nombre;
+        this.edad = edad;
+    }
+}
+
 public class Main {
     public static void main(String[] args) {
         System.out.println("=== SISTEMA DE REGISTRO DE ESTUDIANTES ===");
